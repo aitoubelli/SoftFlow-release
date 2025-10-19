@@ -148,9 +148,9 @@ Accès via HTTPS (reverse proxy avec Nginx ou Traefik).
 
 À la fin du Sprint 0, les éléments suivants **doivent exister** :
 
-- [ ] Les deux dépôts Git créés (`SoftFlow-dev`, `SoftFlow-release`)
-- [ ] Fichiers `readme.md`, `sprint0.md`, `tasks.md`, `documentation.md` dans le dépôt **`release`**
-- [ ] Projet initial Next.js + Express fonctionnel (Hello World API + page frontend)
-- [ ] Fichier `docker-compose.yml` permettant de lancer l’appli localement
-- [ ] Première suite de tests Jest (backend + frontend)
-- [ ] Conventions de nommage et de branche définies (ex: `main`, `dev`, `feature/xxx`)
+- [x] Les deux dépôts Git créés (`SoftFlow-dev`, `SoftFlow-release`)
+- [x] Fichiers `readme.md`, `sprint0.md`, `tasks.md`, `documentation.md` dans le dépôt **`release`**
+- [x] Projet initial Next.js + Express fonctionnel (Hello World API + page frontend)
+- [x] Fichier `docker-compose.yml` permettant de lancer l’appli localement
+- [x] Première suite de tests Jest (backend + frontend)
+- [x] Conventions de nommage et de branche définies (ex: `main`, `dev`, `feature/xxx`)
