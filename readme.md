@@ -39,5 +39,55 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 - Tableau de bord admin (statistiques d’équipe)
 
 ---
+## US
+
+**Gestion des utilisateurs et des rôles**
+
+
+**US-1**: En tant qu'utilisateur, je souhaite pouvoir me connecter avec mon email afin d'accéder à mes fonctionnalités.
+
+**US-2**: En tant qu'Admin, je souhaite pouvoir créer de nouveaux utilisateurs et leur assigner le rôle d'Owner afin de leur déléguer la gestion de projets.
+
+**US-3**: En tant qu'Owner, je souhaite pouvoir créer de nouveaux utilisateurs avec le rôle de Développeur et les affecter à mes projets afin de constituer mon équipe.
+
+
+**Gestion de projet**
+
+
+**US-4**: En tant qu'Owner, je souhaite pouvoir créer un nouveau projet en lui donnant un nom.
+
+**US-5**: En tant qu'Owner ou Développeur, je souhaite pouvoir consulter la liste des projets auxquels je suis affecté.
+
+
+**Gestion des issues**
+
+
+**US-7**: En tant qu'Owner, je souhaite pouvoir créer des issues (User Stories) dans un projet, avec un titre et une description, afin de définir le travail à réaliser.
+
+**US-8**: En tant qu'Owner ou Développeur, je veux pouvoir voir la liste des issues d'un projet afin d'avoir une vue d'ensemble du backlog.
+
+
+**Gestion de tâches**
+
+
+**US-9** : En tant qu'Owner, je souhaite pouvoir créer tâches techniques relier à une issue.
+
+**US-10**: En tant qu'Owner, je souhaite pouvoir affecter des tâches aux développeurs afin de répartir le travail.
+
+
+
+**Gestion des tests**
+
+
+**US-11**: En tant qu'Owner, je souhaite pouvoir créer des fiches de tests liées à une tâche afin de définir les critères d'acceptation.
+
+
+**Gestion des documentations**
+
+
+**US-12**: En tant que Développeur, je souhaite pouvoir écrire de la documentation technique liée à une tâche ou une issue afin de partager la connaissance au sein de l'équipe.
+
+**US-13** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
 
 > ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
+
