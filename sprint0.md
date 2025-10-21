@@ -18,7 +18,6 @@ L’outil sera conçu pour être **auto-hébergé** par l’entreprise, avec un 
 - **Administrateurs système** : créent les comptes et gèrent les accès globaux.
 - **Chefs de projet / Owners** : créent les projets, définissent les releases, créent les issues et les tâches, affectent les développeurs.
 - **Développeurs** : consultent les tâches qui leur sont assignées, signalent l’avancement, participent aux tests.
-- **Testeurs / QA** *(optionnel au Sprint 0)* : exécutent et valident les tests liés aux tâches ou releases.
 
 > **Note** : Au Sprint 0, on se concentre uniquement sur les rôles **Admin**, **Owner** et **Développeur**.
 
