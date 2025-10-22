@@ -1,6 +1,6 @@
 # 📄 Sprint 0 – Cahier des charges initial & fondations du projet
 
-## 🧩 1. Présentation du projet (dans les grandes lignes)
+## 🧩 1. Présentation du projet
 
 L’objectif de ce projet est de développer une **application interne de gestion de production logicielle**, destinée à structurer et automatiser les processus clés du cycle de développement :
 
