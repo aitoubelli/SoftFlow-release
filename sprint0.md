@@ -127,20 +127,24 @@ Accès via HTTPS (reverse proxy avec Nginx ou Traefik).
 ## 📁 9. Structure initiale des dépôts
 
 ### Dépôt `release` (artefacts de gestion) :
-/release-repo
-├── readme.md ← Backlog global
-├── sprint0.md ← Ce document
-├── tasks.md ← Tâches du sprint 0
-├── documentation.md ← Documentation initiale
+```
+release-repo/
+├── readme.md          ← Backlog global
+├── sprint0.md         ← Ce document
+├── tasks.md           ← Tâches du sprint 0
+├── documentation.md   ← Documentation initiale
 └── (futurs: sprint1.md, release.md, etc.)
+```
 
 ### Dépôt `dev` (code source) :
-/dev-repo
-├── backend/ ← Express + MongoDB
-├── frontend/ ← Next.js
+```
+dev-repo/
+├── backend/           ← Express + MongoDB
+├── frontend/          ← Next.js
 ├── docker-compose.yml
 ├── .gitignore
-└── README.md ← Guide de dev local
+└── README.md          ← Guide de dev local
+```
 
 ---
 
