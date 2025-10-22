@@ -9,8 +9,8 @@
 - Créer un formulaire de connexion
 - Créer un bouton de validation
 - Récupérer les données du formulaire :
-- Si le user existe -> afficher une page de bienvenue
-- si il n'existe pas -> Rediriger vers la page d'inscription
+  - Si le user existe -> afficher une page de bienvenue
+  - S'il n'existe pas -> Rediriger vers la page d'inscription
 
 **US-2**
 - Créer une page admin listant les users.
