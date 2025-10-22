@@ -1,8 +1,10 @@
 # 🚀 **Tasks 1**
 
-## 🔗 **Dépendances des USs**
+## 🔗 **Dépendances des US**
 
----
+L'US 3 dépend de l'US 4.
+Les US 2 et 3 dépend des US 0 et 1
+
 
 ### 🧩 **US-0 – Inscription**
 
