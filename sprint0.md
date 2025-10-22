@@ -18,7 +18,6 @@ L’outil sera conçu pour être **auto-hébergé** par l’entreprise, avec un 
 - **Administrateurs système** : créent les comptes et gèrent les accès globaux.
 - **Chefs de projet / Owners** : créent les projets, définissent les releases, créent les issues et les tâches, affectent les développeurs.
 - **Développeurs** : consultent les tâches qui leur sont assignées, signalent l’avancement, participent aux tests.
-- **Testeurs / QA** *(optionnel au Sprint 0)* : exécutent et valident les tests liés aux tâches ou releases.
 
 > **Note** : Au Sprint 0, on se concentre uniquement sur les rôles **Admin**, **Owner** et **Développeur**.
 
@@ -152,9 +151,9 @@ dev-repo/
 
 À la fin du Sprint 0, les éléments suivants **doivent exister** :
 
-- [ ] Les deux dépôts Git créés (`SoftFlow-dev`, `SoftFlow-release`)
-- [ ] Fichiers `readme.md`, `sprint0.md`, `tasks.md`, `documentation.md` dans le dépôt **`release`**
-- [ ] Projet initial Next.js + Express fonctionnel (Hello World API + page frontend)
-- [ ] Fichier `docker-compose.yml` permettant de lancer l’appli localement
-- [ ] Première suite de tests Jest (backend + frontend)
-- [ ] Conventions de nommage et de branche définies (ex: `main`, `dev`, `feature/xxx`)
+- [x] Les deux dépôts Git créés (`SoftFlow-dev`, `SoftFlow-release`)
+- [x] Fichiers `readme.md`, `sprint0.md`, `tasks.md`, `documentation.md` dans le dépôt **`release`**
+- [x] Projet initial Next.js + Express fonctionnel (Hello World API + page frontend)
+- [x] Fichier `docker-compose.yml` permettant de lancer l’appli localement
+- [x] Première suite de tests Jest (backend + frontend)
+- [x] Conventions de nommage et de branche définies (ex: `main`, `dev`, `feature/xxx`)
