@@ -43,20 +43,20 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 **Gestion des utilisateurs et des rôles**
 
-**US-0**: En tant qu'utilisateur, je souhaite pouvoir m'inscrire (role dev par defaut)
+**US-1**: En tant qu'utilisateur, je souhaite pouvoir m'inscrire (role dev par defaut)
 
-**US-1**: En tant qu'utilisateur, je souhaite pouvoir me connecter avec mon email et mdp afin d'accéder à mes fonctionnalités 
+**US-2**: En tant qu'utilisateur, je souhaite pouvoir me connecter avec mon email et mdp afin d'accéder à mes fonctionnalités 
 
-**US-2**: En tant qu'Admin, souhaite assigner le rôle d'Owner a des devs afin de leur déléguer la gestion de projets.
+**US-3**: En tant qu'Admin, souhaite assigner le rôle d'Owner a des devs afin de leur déléguer la gestion de projets.
 
-**US-3**: En tant qu'Owner, je souhaite affecter des devs à mes projets afin de constituer mon équipe.
+**US-4**: En tant qu'Owner, je souhaite affecter des devs à mes projets afin de constituer mon équipe.
 
 
 **Gestion de projet**
 
-**US-4**: En tant qu'Owner, je souhaite pouvoir créer un nouveau projet en lui donnant un nom.
+**US-5**: En tant qu'Owner, je souhaite pouvoir créer un nouveau projet en lui donnant un nom.
 
-**US-5**: En tant qu'Owner ou Développeur, je souhaite pouvoir consulter la liste des projets auxquels je suis affecté.
+**US-6**: En tant qu'Owner ou Développeur, je souhaite pouvoir consulter la liste des projets auxquels je suis affecté.
 
 **-?** En temps qu'Admin, je souhaite avoir une page de statistiques sur l'emsemble de projet.
 
@@ -87,13 +87,15 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 **US-13**: En tant qu'Owner, je souhaite pouvoir créer des fiches de tests liées à une tâche afin de définir les critères d'acceptation.
 
+**US-14**: En tant que Développeur, je souhaite pouvoir marqué comme done les tests que j'ai écrit et fournir les signatures des tests.
+
 
 **Gestion des documentations**
 
 
-**US-14**: En tant que Développeur, je souhaite pouvoir écrire de la documentation technique liée à une tâche ou une issue afin de partager la connaissance au sein de l'équipe.
+**US-15**: En tant que Développeur, je souhaite pouvoir écrire de la documentation technique liée à une tâche ou une issue afin de partager la connaissance au sein de l'équipe.
 
-**US-15** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
+**US-16** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
 
 > ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
 
