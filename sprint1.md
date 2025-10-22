@@ -1,6 +1,6 @@
-# Sprint 1
+# Sprint 1 🏃
 
-## TO DO
+## TO DO 🎯
 
 **US-0:** En tant qu'utilisateur, je souhaite pouvoir m'inscrire (role dev par defaut)
 
