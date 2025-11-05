@@ -33,16 +33,19 @@
 | Enregistrer les données saisit en base de donnée| MOYENNE |
 
 ## US-11: En tant qu'Owner, je souhaite pouvoir affecter des tâches aux développeurs afin de répartir le travail.
+| Tâche | Priorité |
 |------|--------|
 | Créer une liste déroulante permettant d'affecter un dév a l'issue| MOYENNE |
 | En base de donnée, lier le dév à la tasks | MOYENNE |
 
 ## US-12 En temps qu'Owner ou Dév, je souhaite pouvoir modifier le statu d'une tâche (TODO/IN_PROGRESS/ FINISHED)
+| Tâche | Priorité |
 |------|--------|
 | Créer une liste déroulante permettant de changer l'état d'une tasks| MOYENNE |
 | En base de donnée, enregistrer le changement d'état | MOYENNE |
 
 ## US- 13 En temps que dev, je souhaite voir uniquement les taches auquel je suis affecté.
+| Tâche | Priorité |
 |------|--------|
 | Créer une route API listant les tasks en fonction de l'id de l'user s'il est dév| MOYENNE |
 | Afficher les tasks | MOYENNE |
