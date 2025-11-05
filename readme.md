@@ -15,10 +15,10 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 ## 📥 Backlog priorisé (ordre d’implémentation)
 
 ### 🔜 À venir (Sprint 1)
-- [ ] Authentification (login / logout)
-- [ ] Gestion des utilisateurs (rôles : admin, owner, dev)
-- [ ] Création de projets par les owners
-- [ ] Page d’accueil par rôle
+- [ x ] Authentification (login / logout)
+- [ x ] Gestion des utilisateurs (rôles : admin, owner, dev)
+- [ x ] Création de projets par les owners
+- [ x ] Page d’accueil par rôle
 
 ### 🔜 À venir (Sprint 2)
 - [ ] Création d’issues et de tâches
@@ -80,22 +80,24 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 **US-12** En temps qu'Owner, je souhaite pouvoir cloturer une taches.
 
+**US- 13**: En temps que dev, je souhaite voir uniquement les taches auquel je suis affecté.
+
 
 
 **Gestion des tests**
 
 
-**US-13**: En tant qu'Owner, je souhaite pouvoir créer des fiches de tests liées à une tâche afin de définir les critères d'acceptation.
+**US-14**: En tant qu'Owner, je souhaite pouvoir créer des fiches de tests liées à une tâche afin de définir les critères d'acceptation.
 
-**US-14**: En tant que Développeur, je souhaite pouvoir marqué comme done les tests que j'ai écrit et fournir les signatures des tests.
+**US-15**: En tant que Développeur, je souhaite pouvoir marqué comme done les tests que j'ai écrit et fournir les signatures des tests.
 
 
 **Gestion des documentations**
 
 
-**US-15**: En tant que Développeur, je souhaite pouvoir écrire de la documentation technique liée à une tâche ou une issue afin de partager la connaissance au sein de l'équipe.
+**US-16**: En tant que Développeur, je souhaite pouvoir écrire de la documentation technique liée à une tâche ou une issue afin de partager la connaissance au sein de l'équipe.
 
-**US-16** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
+**US-17** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
 
 > ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
 
