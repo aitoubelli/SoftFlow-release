@@ -1,0 +1,78 @@
+git add sprint0.md
+git commit -m "📄 Sprint 0: cahier des charges initial"
+git push origin main
+
+
+
+1. Create and switch to a new branch
+git checkout -b prepare-sprint0
+
+This branch is your sandbox. You can edit, commit, fix, and refine as much as you want.
+
+2. Add your files and commit (as many times as needed)
+
+# Add your files
+git add sprint0.md readme.md tasks.md documentation.md
+
+# First commit
+git commit -m "Draft: sprint0 artifacts"
+
+# Later, after edits...
+git add sprint0.md
+git commit -m "Fix typo in user stories"
+
+# And again...
+git add documentation.md
+git commit -m "Add RBAC details"
+
+3. When you’re 100% happy, squash everything into one clean commit
+You have two clean options:
+
+🔹 Option A: Soft reset + new commit (recommended for beginners)
+# Make sure you're on your working branch
+git checkout prepare-sprint0
+
+# See how many commits you made (e.g., 3)
+git log --oneline
+
+# Go back to the state BEFORE your first draft commit,
+# but KEEP all file changes in your working directory
+git reset --soft HEAD~3   # ← replace "3" with your actual number of commits
+
+# Now stage everything as one clean snapshot
+git add .
+
+# Create ONE perfect commit
+git commit -m "🚀 Sprint 0: initial project artifacts"
+💡 --soft keeps your changes — it just undoes the commit history.
+
+
+🔹 Option B: Interactive rebase (more advanced)
+git rebase -i HEAD~3   # again, replace "3" with your commit count
+Then:
+
+Change pick to squash (or s) on all lines except the first
+Save and quit
+Edit the final commit message to:
+🚀 Sprint 0: initial project artifacts
+Save again
+
+4. Merge into main as a single commit
+# Switch to main (it should be empty or have just a placeholder)
+git checkout main
+
+# Merge your polished work — it will be ONE commit
+git merge --ff-only prepare-sprint0
+--ff-only ensures you don’t create a merge commit — just a clean linear history.
+
+5. Push to remote
+git push origin main
+
+6. (Optional) Delete the temporary branch
+git branch -d prepare-sprint0        # local
+git push origin --delete prepare-sprint0  # remote (if you pushed it)
+
+🎯 Result:
+Your main branch has exactly one meaningful commit.
+No “fix”, “update”, “typo” noise.
+Perfect for project kickoff, audits, or onboarding.
