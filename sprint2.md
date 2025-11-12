@@ -1,5 +1,9 @@
 # 📄 Sprint 2
 
+## 🔗 Dépendances des US
+Les US 8, 9 et 10 dépendent de l'US 7.
+Les US 11, 12 dépendent de l'US 10.
+
 ## 🎯 Objectif
 
 Mettre en place la gestion des issue par les owner ainsi que la gestion des taches par les owner et les développeurs.
