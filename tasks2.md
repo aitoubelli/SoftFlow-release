@@ -1,4 +1,7 @@
-# 🚀 Tasks – Sprint 1
+# 🚀 Tasks – Sprint 2
+## 🔗 Dépendances des US
+Les US 8, 9 et 10 dépendent de l'US 7.
+Les US 11, 12 dépendent de l'US 10.
 
 ## 🧩 US-7: En tant qu'Owner, je souhaite pouvoir créer des issues (User Stories) dans un projet, avec un titre et une description, afin de définir le travail à réaliser.
 
