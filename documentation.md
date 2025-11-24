@@ -77,3 +77,12 @@ Le système repose sur 3 rôles principaux :
     - Frontend : http://localhost:3000
     - API (health check) : http://localhost:8000/api/health
 >ℹ️ Le script init.sh installe les dépendances, configure les variables d’environnement et démarre les conteneurs MongoDB, backend et frontend.
+---
+
+## 👨‍💼 Compte administrateur initial
+
+À la **première exécution** de l’application (lorsque la base de données est vide), un **compte administrateur** est automatiquement créé à partir des variables d’environnement suivantes définies dans `backend/.env` :
+
+```env
+ADMIN_EMAIL=admin@softflow.local
+ADMIN_PASSWORD=AdminPass123!
