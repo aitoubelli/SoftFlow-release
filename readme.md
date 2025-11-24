@@ -97,5 +97,12 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 **US-16** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
 
-> ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
+**Gestion des sprints**
 
+**US-17** : En temps qu'Owner, je souhaite pouvoir créer un sprint pour une durée donnée embarquant plusieurs US.
+
+**Général**
+
+**US-18**: En tant qu'utilisateur de l'application, je souhaite avoir accés à une page "profil" regroupant mes différentes informations (nom, rôle, projets)
+
+> ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
