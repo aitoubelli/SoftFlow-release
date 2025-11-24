@@ -100,10 +100,12 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 **Gestion des sprints**
 
-**US-18** : En temps qu'Owner, je souhaite pouvoir créer un sprint pour une durée donnée embarquant plusieurs US.
+**US-18** : En tant qu'Owner, je souhaite pouvoir créer un sprint pour une durée donnée embarquant plusieurs US.
+
+**US-19** : En tant que Développeur, je souahite povoir consulter un sprint afin de voir les US qui y sont.
 
 **Général**
 
-**US-19**: En tant qu'utilisateur de l'application, je souhaite avoir accés à une page "profil" regroupant mes différentes informations (nom, rôle, projets)
+**US-10**: En tant qu'utilisateur de l'application, je souhaite avoir accés à une page "profil" regroupant mes différentes informations (nom, rôle, projets)
 
 > ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
