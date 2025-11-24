@@ -21,10 +21,10 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 - [ x ] Page d’accueil par rôle
 
 ### 🔜 À venir (Sprint 2)
-- [ ] Création d’issues et de tâches
-- [ ] Affectation de tâches aux développeurs
-- [ ] Tableau de bord développeur (tâches assignées)
-- [ ] Statuts des tâches (todo / in progress / done)
+- [ x ] Création d’issues et de tâches
+- [ x ] Affectation de tâches aux développeurs
+- [ x ] Tableau de bord développeur (tâches assignées)
+- [ x ] Statuts des tâches (todo / in progress / done)
 
 ### 🔜 À venir (Sprint 3)
 - [ ] Planification des sprints
@@ -45,7 +45,7 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 **US-1**: En tant qu'utilisateur, je souhaite pouvoir m'inscrire (role dev par defaut)
 
-**US-2**: En tant qu'utilisateur, je souhaite pouvoir me connecter avec mon email et mdp afin d'accéder à mes fonctionnalités 
+**US-2**: En tant qu'utilisateur, je souhaite pouvoir me connecter avec mon email et mdp afin d'accéder à mes fonctionnalités
 
 **US-3**: En tant qu'Admin, souhaite assigner le rôle d'Owner a des devs afin de leur déléguer la gestion de projets.
 
@@ -100,4 +100,3 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 **US-17** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
 
 > ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
-
