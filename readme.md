@@ -80,29 +80,30 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 **US-12** En temps qu'Owner, je souhaite pouvoir cloturer une taches.
 
+**US- 13**: En temps que dev, je souhaite voir uniquement les taches auquel je suis affecté.
 
 
 **Gestion des tests**
 
 
-**US-13**: En tant qu'Owner, je souhaite pouvoir créer des fiches de tests liées à une tâche afin de définir les critères d'acceptation.
+**US-14**: En tant qu'Owner, je souhaite pouvoir créer des fiches de tests liées à une tâche afin de définir les critères d'acceptation.
 
-**US-14**: En tant que Développeur, je souhaite pouvoir marqué comme done les tests que j'ai écrit et fournir les signatures des tests.
+**US-15**: En tant que Développeur, je souhaite pouvoir marqué comme done les tests que j'ai écrit et fournir les signatures des tests.
 
 
 **Gestion des documentations**
 
 
-**US-15**: En tant que Développeur, je souhaite pouvoir écrire de la documentation technique liée à une tâche ou une issue afin de partager la connaissance au sein de l'équipe.
+**US-16**: En tant que Développeur, je souhaite pouvoir écrire de la documentation technique liée à une tâche ou une issue afin de partager la connaissance au sein de l'équipe.
 
-**US-16** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
+**US-17** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
 
 **Gestion des sprints**
 
-**US-17** : En temps qu'Owner, je souhaite pouvoir créer un sprint pour une durée donnée embarquant plusieurs US.
+**US-18** : En temps qu'Owner, je souhaite pouvoir créer un sprint pour une durée donnée embarquant plusieurs US.
 
 **Général**
 
-**US-18**: En tant qu'utilisateur de l'application, je souhaite avoir accés à une page "profil" regroupant mes différentes informations (nom, rôle, projets)
+**US-19**: En tant qu'utilisateur de l'application, je souhaite avoir accés à une page "profil" regroupant mes différentes informations (nom, rôle, projets)
 
 > ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
