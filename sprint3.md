@@ -1,43 +1,52 @@
 # 📄 Sprint 3
 
 ## 🔗 Dépendances des US
-L'US 15 dépend de la 14.
-L'US 19 dépend de la 18.
-
+- US-18 (création de sprint) dépend de la gestion des tâches (Sprint 2)
+- US-19 (consultation de sprint) dépend de US-18
+- US-17 (documentation projet) est indépendante mais complémentaire des releases
 
 ## 🎯 Objectif
 
-L'objectif de ce troisiéme et dernier sprint et de mettre en place la gestion des tests, des sprints et des releases ainsi qu'une page de gestion de profil (où l'utilisateurs pourras reetrouver ses informations).
+L’objectif de ce troisième sprint est de **finaliser le cycle de production logicielle** en mettant en place :
+- La **gestion des sprints** et des **releases**
+- Le **suivi des tests** (manuels ou automatisés)
+- La **documentation technique et fonctionnelle** attachée aux projets
+- Une **page profil utilisateur** (nom, rôle, projets, etc.)
+- La **documentation de l’API** pour les développeurs
+
+> 💡 Ce sprint clôture la version `v1.0.0` de SoftFlow.
 
 ## 👥 Public concerné
 
-- **Owner** Créé les sprints, les tests et les releases. Mets à jour l'état des tests.
-- **Développeur** Modifie l'état d'un test.
+- **Owner** :  
+  - Crée les **sprints** et **releases**  
+  - Rédige la **documentation** du projet  
+  - Crée les **fiches de test** liées à des tâches ou releases  
+- **Développeur** :  
+  - **Met à jour le statut** des tests (`pass` / `fail`)  
+  - **Consulte** les sprints et la documentation  
+  - Gère son **profil utilisateur**  
+- **Tous les utilisateurs** :  
+  - Accèdent à leur **page profil**
 
 ## 📝 User Stories
 
-US-14: En tant qu'Owner, je souhaite pouvoir créer des fiches de tests liées à une tâche afin de définir les critères d'acceptation.
-
-US-15: En tant que Développeur, je souhaite pouvoir marqué comme done les tests que j'ai écrit et fournir les signatures des tests.
-
-US-16: En tant que Développeur, je souhaite pouvoir écrire de la documentation technique liée à une tâche ou une issue afin de partager la connaissance au sein de l'équipe.
-
-US-17 : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
-
-US-18 : En tant qu'Owner, je souhaite pouvoir créer un sprint pour une durée donnée embarquant plusieurs US.
-
-US-19 : En tant que Développeur, je souahite povoir consulter un sprint afin de voir les US qui y sont.
-
-US-20: En tant qu'utilisateur de l'application, je souhaite avoir accés à une page "profil" regroupant mes différentes informations (nom, rôle, projets)
+- **US-14** : En tant qu’utilisateur, je souhaite accéder à une **page profil** affichant mes informations (nom, email, rôle, projets).
+- **US-15** : En tant qu’Owner, je souhaite **créer une fiche de test** liée à une tâche ou une release, avec un nom et une description.
+- **US-16** : En tant que Développeur, je souhaite **mettre à jour le statut** d’un test (`pass` / `fail`) une fois exécuté.
+- **US-17** : En tant qu’Owner, je souhaite **rédiger de la documentation** (format Markdown) attachée à un projet (ex: guide utilisateur, guide admin).
+- **US-18** : En tant qu’Owner, je souhaite **créer un sprint** (nom, dates) et y affecter des **tâches existantes**.
+- **US-19** : En tant que Développeur, je souhaite **consulter un sprint** pour voir les tâches qui y sont planifiées.
+- **US-20** : En tant que Développeur, je souhaite pouvoir **consulter la documentation de l’API** pour comprendre les endpoints disponibles.
 
 ## 🛠️ Livrables attendus
 
-- Formulaire d'ajout d'un test (frontend + backend)
-- Formulaire d'ajout de tasks (frontend + backend)
-- Page listant les tests d'une tasks.
-- Formulaire d'ajout d'un documentation pour un projet, 2 types de docs : utilisateur et admin (frontend + backend).
-- Page affichant les docs d'un projet
-- Formulaire de création d'un sprint premettant de sélectionner les US embarquées dans le sprint. (frontend + backend)
-- Page permettant de consulter les détails d'un sprint.
-- Page d'accueil
-- 
+- Page **profil utilisateur** (frontend + backend)
+- Formulaire de **création de test** (frontend + backend)
+- Page listant les **tests d’une tâche ou release**
+- Éditeur **Markdown** pour la **documentation projet** (2 types : technique & utilisateur)
+- Page de **lecture de la documentation**
+- Formulaire de **création de sprint** avec sélection des tâches
+- Page de **détail d’un sprint**
+- Documentation **OpenAPI/Swagger** ou **Markdown** de l’API
+- Mise à jour de `documentation.md` (guide utilisateur + dev)
