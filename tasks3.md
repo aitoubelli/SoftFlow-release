@@ -1,67 +1,95 @@
-## 🚀 Tasks – Sprint 3
+# 🚀 Tasks – Sprint 3
 
-### 🔗 Dépendances des US
-* **US 15** dépend de **l’US 14**
-* **US 19** dépend de **l’US 18**
+## 🔗 Dépendances des US
+- US-18 (sprint) dépend des tâches (Sprint 2)
+- US-19 (consultation sprint) dépend de US-18
+- US-21 (release) dépend des sprints et tâches
+- US-20 (profil) est indépendante
 
-### 🧪 US-14 : Création de fiches de tests liées à une tâche
-| Tâche                                                                                                  | Priorité |
-| ------------------------------------------------------------------------------------------------------ | -------- |
-| Créer un bouton d’ajout de test redirigeant vers le formulaire d’ajout                                 | MOYENNE  |
-| Créer un formulaire permettant de saisir un nom, une description et les critères d’acceptation du test | MOYENNE  |
-| Envoyer les données au backend via API                                                                 | MOYENNE  |
-| Enregistrer les données saisies en base de données                                                     | MOYENNE  |
-| Créer une page listant les tests associés à une tâche                                                  | MOYENNE  |
-| Créer une route API permettant de lister les tests d’une tâche                                         | MOYENNE  |
+---
 
+### 👤 US-20 : Page Profil Utilisateur
+| Tâche | Priorité |
+|------|--------|
+| Créer une page `/profile` affichant nom, email, rôle, projets | HAUTE |
+| Permettre la modification du nom et du mot de passe | HAUTE |
+| Hacher le nouveau mot de passe côté backend | HAUTE |
+| (Optionnel) Ajouter un sélecteur d’avatar parmi un set prédéfini | MOYENNE |
 
-### ✔️ US-15 : Marquer un test comme done + signature
-| Tâche                                                            | Priorité |
-| ---------------------------------------------------------------- | -------- |
-| Ajouter une option permettant de marquer un test comme done      | MOYENNE  |
-| Ajouter une zone pour fournir la signature / preuve de test      | MOYENNE  |
-| Créer une route API permettant de mettre à jour l’état d’un test | MOYENNE  |
-| Enregistrer l’état (done) et la signature en base de données     | MOYENNE  |
+---
 
-### 📚 US-16 : Documentation technique
-| Tâche                                                                                | Priorité |
-| ------------------------------------------------------------------------------------ | -------- |
-| Créer un bouton permettant d’ajouter une documentation technique                     | MOYENNE  |
-| Créer un formulaire permettant de saisir un titre + contenu + lien à une tâche/issue | MOYENNE  |
-| Envoyer les données au backend via API                                               | MOYENNE  |
-| Enregistrer la documentation en base de données                                      | MOYENNE  |
-| Créer une page permettant de visualiser une documentation technique                  | MOYENNE  |
-| Créer une route API permettant de récupérer la documentation d'une tâche/issue       | MOYENNE  |
+### 🧪 US-14 : Création de fiches de test
+| Tâche | Priorité |
+|------|--------|
+| Bouton “Ajouter un test” sur la page d’une tâche ou release | MOYENNE |
+| Formulaire : nom, description, type (manuel/auto) | MOYENNE |
+| Backend : modèle `Test` (`targetId`, `targetType`, `status`, `report`) | HAUTE |
+| Route `POST /api/tests` (protégée) | HAUTE |
+| Page listant les tests d’une tâche/release | MOYENNE |
 
-### 📄 US-17 : Documentation utilisateur/admin
-| Tâche                                                                                 | Priorité |
-| ------------------------------------------------------------------------------------- | -------- |
-| Créer un bouton d’ajout de documentation projet (user/admin)                          | MOYENNE  |
-| Créer un formulaire permettant de saisir un titre, un type (user/admin) et un contenu | MOYENNE  |
-| Envoyer les données au backend via API                                                | MOYENNE  |
-| Enregistrer la documentation en base de données                                       | MOYENNE  |
-| Créer une page listant les documentations d’un projet                                 | MOYENNE  |
-| Créer une route API permettant de récupérer les documentations d’un projet            | MOYENNE  |
+---
 
-### 🏁 US-18 : Création de sprint
-| Tâche                                                                                                                 | Priorité |
-| --------------------------------------------------------------------------------------------------------------------- | -------- |
-| Créer un bouton d’ajout de sprint redirigeant vers un formulaire                                                      | MOYENNE  |
-| Créer un formulaire permettant de saisir un nom, une date de début, une date de fin et sélectionner les US embarquées | MOYENNE  |
-| Envoyer les données au backend via API                                                                                | MOYENNE  |
-| Enregistrer le sprint et les US associées en base de données                                                          | MOYENNE  |
+### ✔️ US-15 : Mettre à jour le statut d’un test
+| Tâche | Priorité |
+|------|--------|
+| Afficher un bouton “Marquer comme passé/échoué” | MOYENNE |
+| Route `PATCH /api/tests/:id` pour mettre à jour le statut | HAUTE |
+| Seul le dév assigné (ou l’Owner) peut mettre à jour | HAUTE |
 
-### 📅 US-19 : Consultation d’un sprint
-| Tâche                                                                   | Priorité |
-| ----------------------------------------------------------------------- | -------- |
-| Créer une route API permettant de récupérer les détails d’un sprint     | MOYENNE  |
-| Créer une page permettant de consulter un sprint (dates + US associées) | MOYENNE  |
-| Afficher les US liées au sprint                                         | MOYENNE  |
+---
 
-### 👤 US-20 : Page Profil
-| Tâche                                                                             | Priorité |
-| --------------------------------------------------------------------------------- | -------- |
-| Créer une page "Profil" affichant le nom, le rôle et les projets de l’utilisateur | MOYENNE  |
+### 📚 US-16 & US-17 : Documentation Projet (fusionnée)
+| Tâche | Priorité |
+|------|--------|
+| Ajouter un onglet “Documentation” dans la page projet | MOYENNE |
+| Éditeur Markdown simple (textarea + aperçu) | MOYENNE |
+| Backend : champ `documentation` dans `Project` et `Release` | HAUTE |
+| Route `PATCH /api/projects/:id` pour sauvegarder la doc | HAUTE |
+| Afficher la doc en HTML (sécurisé) sur la page projet | HAUTE |
 
+---
 
+### 🏁 US-18 : Création de Sprint
+| Tâche | Priorité |
+|------|--------|
+| Bouton “Nouveau sprint” dans le projet | MOYENNE |
+| Formulaire : nom, dates, sélection de **tâches existantes** | HAUTE |
+| Backend : modèle `Sprint` (`projectId`, `tasks[]`, `startDate`, `endDate`) | HAUTE |
+| Route `POST /api/projects/:id/sprints` | HAUTE |
 
+---
+
+### 📅 US-19 : Consultation de Sprint
+| Tâche | Priorité |
+|------|--------|
+| Route `GET /api/sprints/:id` | MOYENNE |
+| Page détaillée : dates + liste des tâches avec statut | HAUTE |
+| Lien depuis le tableau de bord du dev | MOYENNE |
+
+---
+
+### 📦 US-21 : Gestion des Releases *(ajoutée)*
+| Tâche | Priorité |
+|------|--------|
+| Bouton “Nouvelle release” dans le projet | HAUTE |
+| Formulaire : version (ex: `1.0.0`), notes, sélection de sprints/tâches | HAUTE |
+| Backend : modèle `Release` (`version`, `notes`, `projectId`, `sprints[]`, `tasks[]`) | HAUTE |
+| Page historique des releases du projet | MOYENNE |
+
+---
+
+### 📖 US-22 : Documentation de l’API *(ajoutée)*
+| Tâche | Priorité |
+|------|--------|
+| Choisir un format : OpenAPI (Swagger) ou Markdown | MOYENNE |
+| Documenter toutes les routes (auth, users, projects, tasks, sprints, releases, tests) | HAUTE |
+| Ajouter une page `/api-docs` (protégée par auth) | HAUTE |
+| Mettre à jour `documentation.md` avec un lien vers la doc API | MOYENNE |
+
+---
+
+### 🧪 Tests & Qualité
+| Tâche | Priorité |
+|------|--------|
+| Écrire des tests Jest pour les nouvelles routes (sprints, releases, tests, profil) | HAUTE |
+| Vérifier les middlewares de rôle (Owner vs Dev) | HAUTE |
