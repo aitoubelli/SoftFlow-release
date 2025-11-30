@@ -86,3 +86,43 @@ Le système repose sur 3 rôles principaux :
 ```env
 ADMIN_EMAIL=admin@softflow.local
 ADMIN_PASSWORD=AdminPass123!
+```
+
+---
+
+## 🔐 Bonnes pratiques
+- Utilisez un mot de passe fort (≥12 caractères, majuscules, chiffres, symboles)
+- Ne jamais commit le fichier .env (il est listé dans .gitignore)
+- En production, injectez ces variables via :
+  - Docker secrets
+  - Variables d’environnement du serveur
+  - Kubernetes secrets
+>ℹ️ Ce mécanisme ne s’exécute qu’une seule fois. Si un utilisateur avec cet email existe déjà, aucun compte n’est recréé.
+
+## 📖 Documentation de l’API (Swagger)
+
+L’API de SoftFlow est entièrement documentée avec la **spécification OpenAPI 3.0** et accessible via **Swagger UI**.
+
+### 🔗 Accès à la documentation interactive
+- **URL** : http://localhost:8000/api-docs
+- **Aucune authentification requise** : la documentation est publiquement accessible pour faciliter l’intégration et le développement.
+
+### 🔑 Authentification des endpoints (API)
+Bien que **la documentation Swagger soit publique**, la plupart des **endpoints de l’API sont protégés** par JWT :
+- Utilisez l’endpoint `POST /auth/login` pour obtenir un token
+- Incluez-le dans les requêtes sous la forme :
+
+- Dans Swagger UI, vous pouvez tester les endpoints protégés en cliquant sur le bouton 🔒 **Authorize** et en entrant votre token.
+
+### 📂 Endpoints principaux
+- **`/auth`** : Inscription, connexion, profil
+- **`/users`** : Gestion des utilisateurs (rôles, listing)
+- **`/profile`** : Édition du profil utilisateur
+- **`/projects`** : Création et gestion de projets
+- **`/issues`** : Création et gestion d’issues
+- **`/tasks`** : Gestion des tâches
+- **`/sprints`** : Gestion des sprints (Sprint 3)
+- **`/releases`** : Gestion des releases (Sprint 3)
+- **`/tests`** : Suivi des tests (Sprint 3)
+
+> ℹ️ Tous les nouveaux endpoints doivent être documentés dans la spécification OpenAPI (`backend/src/docs/openapi.json`) et apparaître automatiquement dans Swagger UI.
