@@ -14,23 +14,24 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 ## 📥 Backlog priorisé (ordre d’implémentation)
 
-### 🔜 À venir (Sprint 1)
-- [ x ] Authentification (login / logout)
-- [ x ] Gestion des utilisateurs (rôles : admin, owner, dev)
-- [ x ] Création de projets par les owners
-- [ x ] Page d’accueil par rôle
+### ✅ Implémenté (Sprint 1)
+- [x] Authentification (login / logout)
+- [x] Gestion des utilisateurs (rôles : admin, owner, dev)
+- [x] Création de projets par les owners
+- [x] Page d'accueil par rôle
 
-### 🔜 À venir (Sprint 2)
-- [ x ] Création d’issues et de tâches
-- [ x ] Affectation de tâches aux développeurs
-- [ x ] Tableau de bord développeur (tâches assignées)
-- [ x ] Statuts des tâches (todo / in progress / done)
+### ✅ Implémenté (Sprint 2)
+- [x] Création d'issues et de tâches
+- [x] Affectation de tâches aux développeurs
+- [x] Tableau de bord développeur (tâches assignées)
+- [x] Statuts des tâches (todo / in progress / done)
 
 ### 🔜 À venir (Sprint 3)
-- [ ] Planification des sprints
+- [x] Planification des sprints (création et consultation)
 - [ ] Gestion des releases (versioning, notes)
 - [ ] Module de documentation (wiki par projet)
 - [ ] Suivi des tests (liés à des tâches ou releases)
+- [x] Page profil utilisateur
 
 ### 💡 Idées futures (non priorisées)
 - Notifications (email ou in-app)

@@ -11,10 +11,10 @@
 ### 👤 US-20 : Page Profil Utilisateur
 | Tâche | Priorité |
 |------|--------|
-| Créer une page `/profile` affichant nom, email, rôle, projets | HAUTE |
-| Permettre la modification du nom et du mot de passe | HAUTE |
-| Hacher le nouveau mot de passe côté backend | HAUTE |
-| (Optionnel) Ajouter un sélecteur d’avatar parmi un set prédéfini | MOYENNE |
+| [x] Créer une page `/profile` affichant nom, email, rôle, projets | HAUTE |
+| [x] Permettre la modification du nom et du mot de passe | HAUTE |
+| [x] Hacher le nouveau mot de passe côté backend | HAUTE |
+| [x] (Optionnel) Ajouter un sélecteur d’avatar parmi un set prédéfini | MOYENNE |
 
 ---
 
@@ -52,19 +52,19 @@
 ### 🏁 US-18 : Création de Sprint
 | Tâche | Priorité |
 |------|--------|
-| Bouton “Nouveau sprint” dans le projet | MOYENNE |
-| Formulaire : nom, dates, sélection de **tâches existantes** | HAUTE |
-| Backend : modèle `Sprint` (`projectId`, `tasks[]`, `startDate`, `endDate`) | HAUTE |
-| Route `POST /api/projects/:id/sprints` | HAUTE |
+| [x] Bouton "Nouveau sprint" dans le projet | MOYENNE |
+| [x] Formulaire : nom, dates, sélection de **tâches existantes** | HAUTE |
+| [x] Backend : modèle `Sprint` (`projectId`, `tasks[]`, `startDate`, `endDate`) | HAUTE |
+| [x] Route `POST /api/projects/:id/sprints` | HAUTE |
 
 ---
 
 ### 📅 US-19 : Consultation de Sprint
 | Tâche | Priorité |
 |------|--------|
-| Route `GET /api/sprints/:id` | MOYENNE |
-| Page détaillée : dates + liste des tâches avec statut | HAUTE |
-| Lien depuis le tableau de bord du dev | MOYENNE |
+| [x] Route `GET /api/sprints/:id` | MOYENNE |
+| [x] Page détaillée : dates + liste des tâches avec statut | HAUTE |
+| [x] Lien depuis le tableau de bord du dev | MOYENNE |
 
 ---
 
@@ -81,10 +81,10 @@
 ### 📖 US-22 : Documentation de l’API *(ajoutée)*
 | Tâche | Priorité |
 |------|--------|
-| Choisir un format : OpenAPI (Swagger) ou Markdown | MOYENNE |
-| Documenter toutes les routes (auth, users, projects, tasks, sprints, releases, tests) | HAUTE |
-| Ajouter une page `/api-docs` (protégée par auth) | HAUTE |
-| Mettre à jour `documentation.md` avec un lien vers la doc API | MOYENNE |
+| [x] Choisir un format : OpenAPI (Swagger) ou Markdown | MOYENNE |
+| [x] Documenter toutes les routes (auth, users, projects, tasks, sprints, releases, tests) | HAUTE |
+| [x] Ajouter une page `/api-docs` (protégée par auth) | HAUTE |
+| [x] Mettre à jour `documentation.md` avec un lien vers la doc API | MOYENNE |
 
 ---
 
