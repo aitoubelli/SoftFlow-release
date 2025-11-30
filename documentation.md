@@ -121,8 +121,39 @@ Bien que **la documentation Swagger soit publique**, la plupart des **endpoints 
 - **`/projects`** : Création et gestion de projets
 - **`/issues`** : Création et gestion d’issues
 - **`/tasks`** : Gestion des tâches
-- **`/sprints`** : Gestion des sprints (Sprint 3)
-- **`/releases`** : Gestion des releases (Sprint 3)
-- **`/tests`** : Suivi des tests (Sprint 3)
+- **`/sprints`** : Gestion des sprints
+- **`/releases`** : Gestion des releases
+- **`/tests`** : Suivi des tests
 
-> ℹ️ Tous les nouveaux endpoints doivent être documentés dans la spécification OpenAPI (`backend/src/docs/openapi.json`) et apparaître automatiquement dans Swagger UI.
+> ℹ️ Tous les nouveaux endpoints doivent être documentés avec des commentaires JSDoc @swagger dans les fichiers de routes (par exemple, `backend/src/routes/auth.routes.js`), et apparaître automatiquement dans Swagger UI via génération dynamique.
+
+### 📝 Comment documenter un nouvel endpoint
+
+Pour documenter un nouvel endpoint, ajoutez un commentaire JSDoc au-dessus de la définition de la route dans le fichier de routes approprié. Utilisez les balises `@swagger` pour décrire l'endpoint selon la spécification OpenAPI.
+
+**Exemple :**
+
+```javascript
+/**
+ * @swagger
+ * /projects:
+ *   get:
+ *     summary: Get all projects
+ *     description: Retrieve a list of all projects
+ *     tags: [Projects]
+ *     security:
+ *       - bearerAuth: []
+ *     responses:
+ *       200:
+ *         description: List of projects
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: array
+ *               items:
+ *                 $ref: '#/components/schemas/Project'
+ */
+router.get('/projects', protect, getProjects);
+```
+
+Assurez-vous que les schémas référencés (comme `Project`) sont définis dans la spécification OpenAPI. La documentation est générée dynamiquement à partir de ces commentaires lors du démarrage de l'application.
