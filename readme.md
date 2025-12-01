@@ -1,6 +1,6 @@
-# 🚀 Backlog – Gestionnaire de Production Logicielle
+# Backlog – Gestionnaire de Production Logicielle
 
-## 🎯 Vision
+## Vision
 Construire un outil interne, léger et auto-hébergé, permettant de gérer efficacement :
 - Les **issues** et **tâches** de développement
 - La planification en **sprints**
@@ -12,28 +12,28 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 ---
 
-## 📥 Backlog priorisé (ordre d’implémentation)
+## Backlog priorisé (ordre d’implémentation)
 
-### ✅ Implémenté (Sprint 1)
+### Implémenté (Sprint 1)
 - [x] Authentification (login / logout)
 - [x] Gestion des utilisateurs (rôles : admin, owner, dev)
 - [x] Création de projets par les owners
 - [x] Page d'accueil par rôle
 
-### ✅ Implémenté (Sprint 2)
+### Implémenté (Sprint 2)
 - [x] Création d'issues et de tâches
 - [x] Affectation de tâches aux développeurs
 - [x] Tableau de bord développeur (tâches assignées)
 - [x] Statuts des tâches (todo / in progress / done)
 
-### 🔜 À venir (Sprint 3)
+### À venir (Sprint 3)
 - [x] Planification des sprints (création et consultation)
 - [ ] Gestion des releases (versioning, notes)
 - [ ] Module de documentation (wiki par projet)
 - [ ] Suivi des tests (liés à des tâches ou releases)
 - [x] Page profil utilisateur
 
-### 💡 Idées futures (non priorisées)
+### Idées futures (non priorisées)
 - Notifications (email ou in-app)
 - Intégration avec Git (webhooks pour commits/liens vers issues)
 - Export PDF des releases
@@ -109,4 +109,4 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 **US-10**: En tant qu'utilisateur de l'application, je souhaite avoir accés à une page "profil" regroupant mes différentes informations (nom, rôle, projets)
 
-> ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
+> Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.

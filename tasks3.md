@@ -1,6 +1,6 @@
-# 🚀 Tasks – Sprint 3
+# Tasks – Sprint 3
 
-## 🔗 Dépendances des US
+## Dépendances des US
 - US-18 (sprint) dépend des tâches (Sprint 2)
 - US-19 (consultation sprint) dépend de US-18
 - US-21 (release) dépend des sprints et tâches
@@ -8,7 +8,7 @@
 
 ---
 
-### 👤 US-20 : Page Profil Utilisateur
+### US-20 : Page Profil Utilisateur
 | Tâche | Priorité |
 |------|--------|
 | [x] Créer une page `/profile` affichant nom, email, rôle, projets | HAUTE |
@@ -18,10 +18,10 @@
 
 ---
 
-### 🧪 US-14 : Création de fiches de test
+### US-14 : Création de fiches de test
 | Tâche | Priorité |
 |------|--------|
-| Bouton “Ajouter un test” sur la page d’une tâche ou release | MOYENNE |
+| Bouton "Ajouter un test" sur la page d’une tâche ou release | MOYENNE |
 | Formulaire : nom, description, type (manuel/auto) | MOYENNE |
 | Backend : modèle `Test` (`targetId`, `targetType`, `status`, `report`) | HAUTE |
 | Route `POST /api/tests` (protégée) | HAUTE |
@@ -29,19 +29,19 @@
 
 ---
 
-### ✔️ US-15 : Mettre à jour le statut d’un test
+### US-15 : Mettre à jour le statut d’un test
 | Tâche | Priorité |
 |------|--------|
-| Afficher un bouton “Marquer comme passé/échoué” | MOYENNE |
+| Afficher un bouton "Marquer comme passé/échoué" | MOYENNE |
 | Route `PATCH /api/tests/:id` pour mettre à jour le statut | HAUTE |
 | Seul le dév assigné (ou l’Owner) peut mettre à jour | HAUTE |
 
 ---
 
-### 📚 US-16 & US-17 : Documentation Projet (fusionnée)
+### US-16 & US-17 : Documentation Projet (fusionnée)
 | Tâche | Priorité |
 |------|--------|
-| Ajouter un onglet “Documentation” dans la page projet | MOYENNE |
+| Ajouter un onglet "Documentation" dans la page projet | MOYENNE |
 | Éditeur Markdown simple (textarea + aperçu) | MOYENNE |
 | Backend : champ `documentation` dans `Project` et `Release` | HAUTE |
 | Route `PATCH /api/projects/:id` pour sauvegarder la doc | HAUTE |
@@ -49,7 +49,7 @@
 
 ---
 
-### 🏁 US-18 : Création de Sprint
+### US-18 : Création de Sprint
 | Tâche | Priorité |
 |------|--------|
 | [x] Bouton "Nouveau sprint" dans le projet | MOYENNE |
@@ -59,7 +59,7 @@
 
 ---
 
-### 📅 US-19 : Consultation de Sprint
+### US-19 : Consultation de Sprint
 | Tâche | Priorité |
 |------|--------|
 | [x] Route `GET /api/sprints/:id` | MOYENNE |
@@ -68,17 +68,17 @@
 
 ---
 
-### 📦 US-21 : Gestion des Releases *(ajoutée)*
+### US-21 : Gestion des Releases *(ajoutée)*
 | Tâche | Priorité |
 |------|--------|
-| Bouton “Nouvelle release” dans le projet | HAUTE |
+| Bouton "Nouvelle release" dans le projet | HAUTE |
 | Formulaire : version (ex: `1.0.0`), notes, sélection de sprints/tâches | HAUTE |
 | Backend : modèle `Release` (`version`, `notes`, `projectId`, `sprints[]`, `tasks[]`) | HAUTE |
 | Page historique des releases du projet | MOYENNE |
 
 ---
 
-### 📖 US-22 : Documentation de l’API *(ajoutée)*
+### US-22 : Documentation de l’API *(ajoutée)*
 | Tâche | Priorité |
 |------|--------|
 | [x] Choisir un format : OpenAPI (Swagger) ou Markdown | MOYENNE |
@@ -88,7 +88,7 @@
 
 ---
 
-### 🧪 Tests & Qualité
+### Tests & Qualité
 | Tâche | Priorité |
 |------|--------|
 | Écrire des tests Jest pour les nouvelles routes (sprints, releases, tests, profil) | HAUTE |

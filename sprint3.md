@@ -1,12 +1,12 @@
-# 📄 Sprint 3
+# Sprint 3
 
-## 🔗 Dépendances des US
+## Dépendances des US
 - **US-18** (création de sprint) dépend de la gestion des tâches (Sprint 2)
 - **US-19** (consultation de sprint) dépend de **US-18**
 - **US-21** (gestion des releases) dépend des sprints et des tâches
 - **US-20** (profil utilisateur) est indépendante
 
-## 🎯 Objectif
+## Objectif
 
 L’objectif de ce troisième sprint est de **finaliser le cycle de production logicielle** en mettant en place :
 
@@ -16,9 +16,9 @@ L’objectif de ce troisième sprint est de **finaliser le cycle de production l
 - Une **page profil utilisateur** complète (lecture + édition)
 - La **documentation de l’API** pour les développeurs
 
-> 💡 Ce sprint clôture la version **`v1.0.0`** de SoftFlow.
+> Ce sprint clôture la version **`v1.0.0`** de SoftFlow.
 
-## 👥 Public concerné
+## Public concerné
 
 - **Owner** :
   - Crée les **sprints** et **releases**
@@ -31,7 +31,7 @@ L’objectif de ce troisième sprint est de **finaliser le cycle de production l
 - **Tous les utilisateurs** :
   - Accèdent à leur **page profil**
 
-## 📝 User Stories
+## User Stories
 
 - **US-14** : En tant qu’utilisateur, je souhaite **accéder à une page profil** affichant mes informations (nom, email, rôle, projets).
 - **US-15** : En tant qu’Owner, je souhaite **créer une fiche de test** liée à une tâche ou une release, avec un nom et une description.
@@ -43,7 +43,7 @@ L’objectif de ce troisième sprint est de **finaliser le cycle de production l
 - **US-21** : En tant qu’Owner, je souhaite **créer une release** (version, notes de version) et y lier des sprints ou des tâches.
 - **US-22** : En tant que Développeur, je souhaite **consulter la documentation de l’API** pour comprendre les endpoints disponibles.
 
-## 🛠️ Livrables attendus
+## Livrables attendus
 
 - Page **profil utilisateur** (lecture + édition) – frontend + backend
 - Formulaire de **création de test** + page de liste
