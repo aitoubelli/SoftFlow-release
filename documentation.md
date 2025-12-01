@@ -99,6 +99,52 @@ ADMIN_PASSWORD=AdminPass123!
   - Kubernetes secrets
 >ℹ️ Ce mécanisme ne s’exécute qu’une seule fois. Si un utilisateur avec cet email existe déjà, aucun compte n’est recréé.
 
+---
+
+## 🧪 Tests et couverture
+
+### Lancer les tests
+```bash
+# Backend
+cd backend && npm test
+
+# Frontend
+cd frontend && npm test
+```
+
+### Générer les rapports de couverture
+```bash
+# Backend
+cd backend && npm run test:coverage
+
+# Frontend
+cd frontend && npm run test:coverage
+```
+
+Les rapports de couverture sont générés dans le dossier `coverage/` de chaque partie (backend et frontend).
+
+## 🔍 Linting
+
+### Vérifier le code
+```bash
+# Backend
+cd backend && npm run lint
+
+# Frontend
+cd frontend && npm run lint
+```
+
+### Corriger automatiquement les erreurs de linting
+```bash
+# Backend
+cd backend && npm run lint:fix
+
+# Frontend
+cd frontend && npm run lint:fix
+```
+
+---
+
 ## 📖 Documentation de l’API (Swagger)
 
 L’API de SoftFlow est entièrement documentée avec la **spécification OpenAPI 3.0** et accessible via **Swagger UI**.
