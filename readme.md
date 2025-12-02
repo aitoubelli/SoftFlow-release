@@ -28,9 +28,9 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 ### À venir (Sprint 3)
 - [x] Planification des sprints (création et consultation)
-- [ ] Gestion des releases (versioning, notes)
-- [ ] Module de documentation (wiki par projet)
-- [ ] Suivi des tests (liés à des tâches ou releases)
+- [x] Gestion des releases (versioning, notes)
+- [x] Module de documentation (wiki par projet)
+- [x] Suivi des tests (liés à des tâches ou releases)
 - [x] Page profil utilisateur
 
 ### Idées futures (non priorisées)

@@ -21,31 +21,31 @@
 ### US-14 : Création de fiches de test
 | Tâche | Priorité |
 |------|--------|
-| Bouton "Ajouter un test" sur la page d’une tâche ou release | MOYENNE |
-| Formulaire : nom, description, type (manuel/auto) | MOYENNE |
-| Backend : modèle `Test` (`targetId`, `targetType`, `status`, `report`) | HAUTE |
-| Route `POST /api/tests` (protégée) | HAUTE |
-| Page listant les tests d’une tâche/release | MOYENNE |
+| [x] Bouton "Ajouter un test" sur la page d’une tâche ou release | MOYENNE |
+| [x] Formulaire : nom, description, type (manuel/auto) | MOYENNE |
+| [x] Backend : modèle `Test` (`targetId`, `targetType`, `status`, `report`) | HAUTE |
+| [x] Route `POST /api/tests` (protégée) | HAUTE |
+| [x] Page listant les tests d’une tâche/release | MOYENNE |
 
 ---
 
 ### US-15 : Mettre à jour le statut d’un test
 | Tâche | Priorité |
 |------|--------|
-| Afficher un bouton "Marquer comme passé/échoué" | MOYENNE |
-| Route `PATCH /api/tests/:id` pour mettre à jour le statut | HAUTE |
-| Seul le dév assigné (ou l’Owner) peut mettre à jour | HAUTE |
+| [x] Afficher un bouton "Marquer comme passé/échoué" | MOYENNE |
+| [x] Route `PATCH /api/tests/:id` pour mettre à jour le statut | HAUTE |
+| [x] Seul le dév assigné (ou l’Owner) peut mettre à jour | HAUTE |
 
 ---
 
 ### US-16 & US-17 : Documentation Projet (fusionnée)
 | Tâche | Priorité |
 |------|--------|
-| Ajouter un onglet "Documentation" dans la page projet | MOYENNE |
-| Éditeur Markdown simple (textarea + aperçu) | MOYENNE |
-| Backend : champ `documentation` dans `Project` et `Release` | HAUTE |
-| Route `PATCH /api/projects/:id` pour sauvegarder la doc | HAUTE |
-| Afficher la doc en HTML (sécurisé) sur la page projet | HAUTE |
+| [x] Ajouter un onglet "Documentation" dans la page projet | MOYENNE |
+| [x] Éditeur Markdown simple (textarea + aperçu) | MOYENNE |
+| [x] Backend : champ `documentation` dans `Project` et `Release` | HAUTE |
+| [x] Route `PATCH /api/projects/:id` pour sauvegarder la doc | HAUTE |
+| [x] Afficher la doc en HTML (sécurisé) sur la page projet | HAUTE |
 
 ---
 
@@ -71,10 +71,10 @@
 ### US-21 : Gestion des Releases *(ajoutée)*
 | Tâche | Priorité |
 |------|--------|
-| Bouton "Nouvelle release" dans le projet | HAUTE |
-| Formulaire : version (ex: `1.0.0`), notes, sélection de sprints/tâches | HAUTE |
-| Backend : modèle `Release` (`version`, `notes`, `projectId`, `sprints[]`, `tasks[]`) | HAUTE |
-| Page historique des releases du projet | MOYENNE |
+| [x] Bouton "Nouvelle release" dans le projet | HAUTE |
+| [x] Formulaire : version (ex: `1.0.0`), notes, sélection de sprints/tâches | HAUTE |
+| [x] Backend : modèle `Release` (`version`, `notes`, `projectId`, `sprints[]`, `tasks[]`) | HAUTE |
+| [x] Page historique des releases du projet | MOYENNE |
 
 ---
 
@@ -91,5 +91,5 @@
 ### Tests & Qualité
 | Tâche | Priorité |
 |------|--------|
-| Écrire des tests Jest pour les nouvelles routes (sprints, releases, tests, profil) | HAUTE |
-| Vérifier les middlewares de rôle (Owner vs Dev) | HAUTE |
+| [x] Écrire des tests Jest pour les nouvelles routes (sprints, releases, tests, profil) | HAUTE |
+| [x] Vérifier les middlewares de rôle (Owner vs Dev) | HAUTE |
