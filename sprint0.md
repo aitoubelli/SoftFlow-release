@@ -1,6 +1,6 @@
-# 📄 Sprint 0 – Cahier des charges initial & fondations du projet
+# Sprint 0 – Cahier des charges initial & fondations du projet
 
-## 🧩 1. Présentation du projet
+## 1. Présentation du projet
 
 L’objectif de ce projet est de développer une **application interne de gestion de production logicielle**, destinée à structurer et automatiser les processus clés du cycle de développement :
 
@@ -13,7 +13,7 @@ L’outil sera conçu pour être **auto-hébergé** par l’entreprise, avec un 
 
 ---
 
-## 👥 2. Public concerné
+## 2. Public concerné
 
 - **Administrateurs système** : créent les comptes et gèrent les accès globaux.
 - **Chefs de projet / Owners** : créent les projets, définissent les releases, créent les issues et les tâches, affectent les développeurs.
@@ -23,7 +23,7 @@ L’outil sera conçu pour être **auto-hébergé** par l’entreprise, avec un 
 
 ---
 
-## 🗓️ 3. Calendrier prévisionnel
+## 3. Calendrier prévisionnel
 
 | Sprint       | Objectif principal                                                                                                                                |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -36,7 +36,7 @@ L’outil sera conçu pour être **auto-hébergé** par l’entreprise, avec un 
 
 ---
 
-## 🎯 4. Caractéristiques et objectifs de l’application
+## 4. Caractéristiques et objectifs de l’application
 
 ### Fonctionnalités attendues (à terme) :
 
@@ -66,15 +66,15 @@ Ci-dessous sont présentées les maquettes des différentes interfaces de l'appl
 
 ### Objectifs du Sprint 0 :
 
-- ✅ Valider l’architecture technique
-- ✅ Créer les deux dépôts Git (`dev` / `release`)
-- ✅ Rédiger les premières user stories
-- ✅ Produire les artefacts de base (`readme.md`, `sprint0.md`, `tasks.md`, etc.)
-- ✅ Définir les conventions de nommage, de branche et de commit
+- Valider l’architecture technique
+- Créer les deux dépôts Git (`dev` / `release`)
+- Rédiger les premières user stories
+- Produire les artefacts de base (`readme.md`, `sprint0.md`, `tasks.md`, etc.)
+- Définir les conventions de nommage, de branche et de commit
 
 ---
 
-## 🛠️ 5. Hébergement et déploiement
+## 5. Hébergement et déploiement
 
 ### Stack technique choisie :
 
@@ -93,19 +93,19 @@ Accès via HTTPS (reverse proxy avec Nginx ou Traefik).
 
 ---
 
-## 📚 6. Documentation à fournir
+## 6. Documentation à fournir
 
 | Type                              | Contenu                                                      | Livrable au Sprint 0 ?                           |
 | --------------------------------- | ------------------------------------------------------------ | ------------------------------------------------ |
-| **Documentation technique (dev)** | Architecture, conventions, API specs, scripts d’installation | ✅ Oui (base dans `documentation.md`)            |
-| **Documentation utilisateur**     | Guide d’utilisation (rôles, création de tâche, etc.)         | ❌ Non (à partir du Sprint 1)                    |
-| **Documentation admin**           | Installation, gestion des comptes, backup                    | ✅ Partiel (préparation dans `documentation.md`) |
+| **Documentation technique (dev)** | Architecture, conventions, API specs, scripts d’installation | Oui (base dans `documentation.md`)            |
+| **Documentation utilisateur**     | Guide d’utilisation (rôles, création de tâche, etc.)         | Non (à partir du Sprint 1)                    |
+| **Documentation admin**           | Installation, gestion des comptes, backup                    | Partiel (préparation dans `documentation.md`) |
 
 > Toute la documentation sera centralisée dans le fichier **`documentation.md`** à la racine du dépôt **`release`**.
 
 ---
 
-## 🔍 7. Suivi de l’exécution
+## 7. Suivi de l’exécution
 
 ### Méthodologie :
 
@@ -127,9 +127,9 @@ Accès via HTTPS (reverse proxy avec Nginx ou Traefik).
 
 ---
 
-## 📝 8. User Stories (Sprint 0)
+## 8. User Stories (Sprint 0)
 
-> _Le Sprint 0 est principalement un sprint de préparation. Les user stories sont donc orientées “setup” et “spécification”._
+> _Le Sprint 0 est principalement un sprint de préparation. Les user stories sont donc orientées "setup" et "spécification"._
 
 | ID         | User Story                                                                                                                                                        | Priorité |
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
@@ -142,7 +142,7 @@ Accès via HTTPS (reverse proxy avec Nginx ou Traefik).
 
 ---
 
-## 📁 9. Structure initiale des dépôts
+## 9. Structure initiale des dépôts
 
 ### Dépôt `release` (artefacts de gestion) :
 
@@ -168,7 +168,7 @@ dev-repo/
 
 ---
 
-## ✅ 10. Livrables du Sprint 0
+## 10. Livrables du Sprint 0
 
 À la fin du Sprint 0, les éléments suivants **doivent exister** :
 

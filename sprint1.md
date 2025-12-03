@@ -1,6 +1,6 @@
-# 📄 Sprint 1 – Authentification & Gestion des Rôles
+# Sprint 1 – Authentification & Gestion des Rôles
 
-## 🎯 Objectif
+## Objectif
 Mettre en place le système d’authentification et de gestion des rôles (Admin, Owner, Dev) pour permettre :
 - L’inscription et la connexion des utilisateurs
 - La délégation de droits par l’administrateur
@@ -12,14 +12,14 @@ Mettre en place le système d’authentification et de gestion des rôles (Admin
 
 ---
 
-## 👥 Public concerné
+## Public concerné
 - **Administrateur** : crée le premier compte (via `.env`), promeut les Owners
 - **Owner** : crée des projets, gère son équipe
 - **Développeur** : s’inscrit, se connecte, rejoint des projets
 
 ---
 
-## 📝 User Stories
+## User Stories
 
 | ID | User Story |
 |----|-----------|
@@ -30,12 +30,12 @@ Mettre en place le système d’authentification et de gestion des rôles (Admin
 | **US-4** | En tant qu’**Owner**, je souhaite **créer un projet** (nom, description). |
 | **US-5** *(technique)* | À la première exécution, si la base est vide, **créer automatiquement un compte admin** à partir des variables d’environnement (`ADMIN_EMAIL`, `ADMIN_PASSWORD`). |
 
-> 🔐 Le mot de passe est **haché** (bcrypt).
-> 🌐 L’API gère les **CORS** pour `http://localhost:3000`.
+> Le mot de passe est **haché** (bcrypt).
+> L’API gère les **CORS** pour `http://localhost:3000`.
 
 ---
 
-## 🛠️ Livrables attendus
+## Livrables attendus
 - Formulaire d’inscription (frontend + backend)
 - Formulaire de connexion + gestion de session (JWT)
 - Page admin listant les utilisateurs + bouton de promotion

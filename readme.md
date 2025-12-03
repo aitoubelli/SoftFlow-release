@@ -1,6 +1,6 @@
-# 🚀 Backlog – Gestionnaire de Production Logicielle
+# Backlog – Gestionnaire de Production Logicielle
 
-## 🎯 Vision
+## Vision
 Construire un outil interne, léger et auto-hébergé, permettant de gérer efficacement :
 - Les **issues** et **tâches** de développement
 - La planification en **sprints**
@@ -12,27 +12,28 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 ---
 
-## 📥 Backlog priorisé (ordre d’implémentation)
+## Backlog priorisé (ordre d’implémentation)
 
-### 🔜 À venir (Sprint 1)
-- [ x ] Authentification (login / logout)
-- [ x ] Gestion des utilisateurs (rôles : admin, owner, dev)
-- [ x ] Création de projets par les owners
-- [ x ] Page d’accueil par rôle
+### Implémenté (Sprint 1)
+- [x] Authentification (login / logout)
+- [x] Gestion des utilisateurs (rôles : admin, owner, dev)
+- [x] Création de projets par les owners
+- [x] Page d'accueil par rôle
 
-### 🔜 À venir (Sprint 2)
-- [ x ] Création d’issues et de tâches
-- [ x ] Affectation de tâches aux développeurs
-- [ x ] Tableau de bord développeur (tâches assignées)
-- [ x ] Statuts des tâches (todo / in progress / done)
+### Implémenté (Sprint 2)
+- [x] Création d'issues et de tâches
+- [x] Affectation de tâches aux développeurs
+- [x] Tableau de bord développeur (tâches assignées)
+- [x] Statuts des tâches (todo / in progress / done)
 
-### 🔜 À venir (Sprint 3)
-- [ ] Planification des sprints
-- [ ] Gestion des releases (versioning, notes)
-- [ ] Module de documentation (wiki par projet)
-- [ ] Suivi des tests (liés à des tâches ou releases)
+### À venir (Sprint 3)
+- [x] Planification des sprints (création et consultation)
+- [x] Gestion des releases (versioning, notes)
+- [x] Module de documentation (wiki par projet)
+- [x] Suivi des tests (liés à des tâches ou releases)
+- [x] Page profil utilisateur
 
-### 💡 Idées futures (non priorisées)
+### Idées futures (non priorisées)
 - Notifications (email ou in-app)
 - Intégration avec Git (webhooks pour commits/liens vers issues)
 - Export PDF des releases
@@ -83,7 +84,6 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 **US- 13**: En temps que dev, je souhaite voir uniquement les taches auquel je suis affecté.
 
 
-
 **Gestion des tests**
 
 
@@ -99,4 +99,14 @@ L’outil remplace les solutions externes (Jira, Trello) par une alternative ma�
 
 **US-17** : En tant qu'Owner, je souhaite pouvoir créer des pages de documentation (utilisateur, admin) pour le projet afin de produire les livrables finaux.
 
-> ℹ️ Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
+**Gestion des sprints**
+
+**US-18** : En tant qu'Owner, je souhaite pouvoir créer un sprint pour une durée donnée embarquant plusieurs US.
+
+**US-19** : En tant que Développeur, je souahite povoir consulter un sprint afin de voir les US qui y sont.
+
+**Général**
+
+**US-10**: En tant qu'utilisateur de l'application, je souhaite avoir accés à une page "profil" regroupant mes différentes informations (nom, rôle, projets)
+
+> Ce backlog est vivant. Il est mis à jour à chaque revue de sprint.
